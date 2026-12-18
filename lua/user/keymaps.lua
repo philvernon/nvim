@@ -67,8 +67,8 @@ leader("fd", "<cmd>Telescope diagnostics<CR>", "Diagnostics")
 leader("fr", "<cmd>Telescope resume<CR>", "Resume")
 
 -- neo-tree
-keymap("n", "<C-t>", "<cmd>Yazi toggle float<CR>", opts)
-leader("es", "<cmd>Neotree reveal<CR>", "Files")
+keymap("n", "<C-t>", "<cmd>Yazi toggle<CR>", opts)
+leader("es", "<cmd>Yazi<CR>", "Files")
 leader("el", "<cmd>Neotree left<CR>", "Open left")
 leader("ef", "<cmd>Neotree float<CR>", "Open float")
 -- buffer

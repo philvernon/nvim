@@ -31,7 +31,7 @@ local function apply_markdown_highlights()
 		["@markup.quote.markdown"] = { fg = colors.overlay1 },
 		["@markup.raw.markdown_inline"] = { fg = colors.text, bg = colors.surface0 },
 		["@markup.strong.markdown_inline"] = { fg = colors.text, bold = true },
-		MarkdownNormal = { fg = colors.subtext0 },
+		-- MarkdownNormal = { fg = colors.subtext0 },
 	}
 
 	for group, opts in pairs(highlights) do
